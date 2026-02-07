@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razones por las que te Amo 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Portada -->
+        <header class="portada" id="portada">
+            <div class="corazon-animado">❤️</div>
+            <h1>Para mi amor</h1>
+            <p class="subtitulo">Cada día descubro nuevas razones para amarte...</p>
+            <button class="btn-empezar" onclick="empezarGaleria()">
+                Descubrir las razones <i class="fas fa-heart"></i>
+            </button>
+        </header>
+
+        <!-- Galería de Razones -->
+        <main class="galeria" id="galeria" style="display: none;">
+            <div class="contador">
+                <span id="razon-actual">1</span> de <span id="total-razones">50</span>
+            </div>
+            
+            <div class="tarjeta-razon">
+                <div class="numero-razon">Razón #<span id="numero">1</span></div>
+                <p class="texto-razon" id="texto-razon">
+                    Por tu risa contagiosa que ilumina mis días más grises
+                </p>
+                <div class="categoria" id="categoria">💖 Como me haces sentir</div>
+                
+                <div class="acciones">
+                    <button class="btn-accion" onclick="razonAnterior()">
+                        <i class="fas fa-arrow-left"></i> Anterior
+                    </button>
+                    <button class="btn-favorito" onclick="marcarFavorito()">
+                        <i class="far fa-heart"></i> Favorita
+                    </button>
+                    <button class="btn-accion" onclick="siguienteRazon()">
+                        Siguiente <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="navegacion">
+                <button class="btn-secundario" onclick="razonAleatoria()">
+                    <i class="fas fa-random"></i> Razón sorpresa
+                </button>
+                <button class="btn-secundario" onclick="verFavoritas()">
+                    <i class="fas fa-star"></i> Ver favoritas
+                </button>
+                <button class="btn-secundario" onclick="volverPortada()">
+                    <i class="fas fa-home"></i> Inicio
+                </button>
+            </div>
+
+            <!-- Mini galería de fotos -->
+            <div class="mini-galeria">
+                <div class="fotos-preview">
+                    <img src="src/imag1.jpeg" alt="" class="foto-mini">
+                    <img src="src/imag2.jpeg" alt="" class="foto-mini">
+                    <img src="src/imag3.jpeg" alt="" class="foto-mini">
+                </div>
+            </div>
+        </main>
+
+        <!-- Lista de Favoritas -->
+        <section class="favoritas" id="favoritas" style="display: none;">
+            <h2><i class="fas fa-star"></i> Tus razones favoritas</h2>
+            <div id="lista-favoritas"></div>
+            <button class="btn-volver" onclick="volverGaleria()">
+                <i class="fas fa-arrow-left"></i> Volver a la galería
+            </button>
+        </section>
+    </div>
+
+    <!-- Efectos de confeti -->
+    <div id="confeti"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
